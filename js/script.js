@@ -78,7 +78,7 @@ const mainStage = new Stage("main-canvas");
 const stages = [trailsStage, mainStage];
 
 //随机文字烟花内容
-const randomWords = ["顺其自然", "清静无为","心想事成"];
+const randomWords = ["新年快乐", "新颖花蕾","2026更好"];
 const wordDotsMap = {};
 randomWords.forEach((word) => {
 	wordDotsMap[word] = MyMath.literalLattice(word, 3, "Gabriola,华文琥珀", "90px");
@@ -2586,6 +2586,6 @@ if (IS_HEADER) {
 
 window.addEventListener('click', () => {
     const bgm = document.getElementById("bgm");
-    bgm.volume = 0.1;  // ⭐ 背景音乐音量(0~1之间)，建议0.2~0.4
+    bgm.volume = 0.4;  // ⭐ 背景音乐音量(0~1之间)，建议0.2~0.4
     bgm.play().catch(err => console.log("音乐播放失败:", err));
 }, { once: true });
